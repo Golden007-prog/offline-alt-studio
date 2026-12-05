@@ -1,0 +1,52 @@
+{
+  "id": "gallery-route",
+  "title": "The gallery route card",
+  "visual": {
+    "kind": "route",
+    "title": "To the print studio",
+    "description": "The three stops below are connected in left-to-right order.",
+    "items": [
+      {
+        "label": "1",
+        "value": "West door"
+      },
+      {
+        "label": "2",
+        "value": "Atrium lift"
+      },
+      {
+        "label": "3",
+        "value": "Print studio"
+      }
+    ]
+  },
+  "contexts": [
+    {
+      "id": "visitor",
+      "name": "First-time visitor guide",
+      "purpose": "informative",
+      "placement": "The route card is the guide’s only explanation of the stop sequence. Convey the starting point, the intermediate stop and the destination.",
+      "nearby": "“Use this route for the print workshop.”",
+      "reference": "From the west door, go via the atrium lift to the print studio.",
+      "reason": "The reader can follow the order of the stops. Directions or floor numbers would add details the map does not show."
+    },
+    {
+      "id": "written",
+      "name": "Written itinerary",
+      "purpose": "decorative",
+      "placement": "The route card decorates the written directions. It has no link or additional markings.",
+      "nearby": "“Start at the west door. Go to the atrium lift, then continue to the print studio.”",
+      "reference": "",
+      "reason": "The written itinerary supplies every stop in order. Repeating the list would add no new direction."
+    },
+    {
+      "id": "maplink",
+      "name": "Image-only map link",
+      "purpose": "functional",
+      "placement": "The route card is the only content and accessible name of a link that opens the museum’s full visitor map.",
+      "nearby": "“Plan your visit.”",
+      "reference": "Open the museum visitor map",
+      "reason": "Describe where this link takes a visitor. A description of this particular route would make the link sound narrower than its destination."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline Alt Studio</title><link rel="stylesheet" href="style.css"><script defer src="core.js"></script><script defer src="examples.js"></script><script defer src="app.js"></script></head>
+<body><header><div class="brand"><span aria-hidden="true">◧</span> Offline Alt Studio</div><a href="https://github.com/Golden007-prog/offline-alt-studio">GitHub ↗</a></header>
+<main><div class="intro"><h1>One image.<br><em>Different jobs.</em></h1><p>Write an alternative for the image where it appears. Change its context and try the same visual again.</p></div>
+<div class="controls"><label>Exercise<select id="exercise"></select></label><label>Page context<select id="context"></select></label></div>
+<div class="columns"><article aria-labelledby="visual-title"><h2 id="visual-title"></h2><div id="art" aria-hidden="true"></div><details><summary>Read the visual in words</summary><p id="description"></p></details>
+<h3>Where it appears</h3><p id="placement"></p><h3>Nearby page text</h3><blockquote id="nearby"></blockquote></article>
+<section aria-labelledby="write-title"><h2 id="write-title">Your alternative</h2><label for="draft">Alt text for this context</label><textarea id="draft" placeholder="What would the reader need here?"></textarea>
+<label class="check"><input id="empty" type="checkbox"> Use an empty alt attribute</label><button id="review">Compare with an example</button>
+<div id="feedback" hidden><h3 id="purpose" tabindex="-1"></h3><p class="mini">Your version</p><pre id="your-version"></pre><p class="mini">One authored example</p><pre id="reference"></pre><p id="reason"></p><button id="next" class="secondary">Try the next context →</button></div>
+<p class="note">Drafts stay on this page until it is reloaded. Review the reasoning and decide what you would change.</p></section></div><footer><a href="https://github.com/Golden007-prog/offline-alt-studio/blob/main/CONTRIBUTING.md">Contribute an exercise ↗</a></footer></main></body></html>

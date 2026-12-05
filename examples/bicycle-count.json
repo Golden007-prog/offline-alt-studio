@@ -1,0 +1,52 @@
+{
+  "id": "bicycle-count",
+  "title": "The riverside bike counter",
+  "visual": {
+    "kind": "bars",
+    "title": "Riverside cycle counts",
+    "description": "Three vertical bars share a zero baseline. Their labels show crossings per morning.",
+    "items": [
+      {
+        "label": "Tuesday",
+        "value": 24
+      },
+      {
+        "label": "Wednesday",
+        "value": 48
+      },
+      {
+        "label": "Thursday",
+        "value": 36
+      }
+    ]
+  },
+  "contexts": [
+    {
+      "id": "brief",
+      "name": "Morning traffic brief",
+      "purpose": "informative",
+      "placement": "The chart is evidence for the short news item. Readers need to know when the busiest morning occurred and how it compares with Tuesday.",
+      "nearby": "“We counted bikes on three mornings this week.”",
+      "reference": "Wednesday had the most crossings, 48, double Tuesday’s 24. Thursday had 36.",
+      "reason": "The Wednesday peak and Tuesday comparison answer the question raised by the story. The values also let readers recover this small dataset."
+    },
+    {
+      "id": "transcript",
+      "name": "Chart beside a transcript",
+      "purpose": "decorative",
+      "placement": "The same chart immediately follows this complete text summary. It adds no extra information and has no interaction.",
+      "nearby": "“Riverside recorded 24 crossings Tuesday, 48 Wednesday and 36 Thursday. Wednesday was the busiest morning.”",
+      "reference": "",
+      "reason": "The surrounding paragraph already gives the values and conclusion. An empty alt attribute lets many screen readers skip the repeated visual."
+    },
+    {
+      "id": "archive",
+      "name": "Image-only archive link",
+      "purpose": "functional",
+      "placement": "The chart is the only content of a link to the full morning-count archive. The link has no other accessible name.",
+      "nearby": "“Browse the project archives.”",
+      "reference": "Open the Riverside morning cycle-count archive",
+      "reason": "The visitor needs the link destination. Listing the three counts would leave that destination unclear."
+    }
+  ]
+}

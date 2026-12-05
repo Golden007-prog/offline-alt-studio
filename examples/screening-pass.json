@@ -1,0 +1,52 @@
+{
+  "id": "screening-pass",
+  "title": "The screening ticket",
+  "visual": {
+    "kind": "ticket",
+    "title": "Harbour Film Club",
+    "description": "A paper admission ticket with three printed fields.",
+    "items": [
+      {
+        "label": "Screening",
+        "value": "Night Ferry"
+      },
+      {
+        "label": "Date and time",
+        "value": "12 June · 19:30"
+      },
+      {
+        "label": "Seat",
+        "value": "B12"
+      }
+    ]
+  },
+  "contexts": [
+    {
+      "id": "message",
+      "name": "A guest’s booking message",
+      "purpose": "informative",
+      "placement": "The image holds the guest’s only copy of the screening and booking details. Write an equivalent that the guest can use at the venue.",
+      "nearby": "“Here is your confirmed booking.”",
+      "reference": "Harbour Film Club: Night Ferry, 12 June at 19:30, seat B12.",
+      "reason": "The film, date, time, venue and seat are the information the guest needs. A description of the paper texture does not convey the booking."
+    },
+    {
+      "id": "receipt",
+      "name": "Illustrated receipt",
+      "purpose": "decorative",
+      "placement": "The same ticket follows an accessible HTML booking summary containing every printed field. The illustration is static.",
+      "nearby": "“Harbour Film Club — Night Ferry. 12 June, 19:30. Your seat is B12.”",
+      "reference": "",
+      "reason": "Repeating the ticket after its text equivalent would make the guest listen to the booking twice."
+    },
+    {
+      "id": "download",
+      "name": "Image-only ticket download",
+      "purpose": "functional",
+      "placement": "The ticket thumbnail is the only content of a link that downloads the booking as a PDF. The link has no separate accessible name.",
+      "nearby": "“Your booking is ready.”",
+      "reference": "Download the Night Ferry ticket (PDF)",
+      "reason": "The action and file type describe what activating the link does. Seat B12 belongs in the booking details."
+    }
+  ]
+}
